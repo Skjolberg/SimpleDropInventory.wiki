@@ -8,36 +8,11 @@ Arguments are required or optional, depending on the character:
 
 ## Commands:
 
-`- sbr reload`
+`- sdi reload`
 <p>Reload the plugin</p>
 
 ***
 
-`- sbr region set/remove <name>`
-<p>Establish a region</p>
-
-***
-
-`- sbr bypass`
-<p>Allows you to break and place blocks in a region. (If a block is regenerating and is removed, it is deleted from the regeneration.</p>
-
-***
-
-`- sbr stats total`
-<p>Gets the total number of mined blocks in regions where SBR operates.</p>
-
-***
-
-`- sbr purge blocks`
-<p>Delete old blocks from storage that are no longer in BlockList.yml</p>
-
-***
-
-`- sbr purge players <days>`
-<p>Delete the data of players who have not logged in for (x) days.</p>
-
-***
-
-`- sbr terminate`
-<p>Complete the current block regeneration.</p>
+`- sdi drop`
+<p>Alternates the possibility of dropping items directly into the inventory, in addition to experience.</p>
 
