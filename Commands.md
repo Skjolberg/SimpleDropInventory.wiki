@@ -1,8 +1,8 @@
-Commands available for use with SimpleBlockRegen.
+Commands available for use with SimpleDropInventory.
 
-Arguments are either mandatory or optional, depending on the character:
+Arguments are required or optional, depending on the character:
 - Optional: []
-- Obligatory: <>
+- Required: <>
 - There are several options that can be used in this argument: /
 
 
