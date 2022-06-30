@@ -1,0 +1,43 @@
+Commands available for use with SimpleBlockRegen.
+
+Arguments are either mandatory or optional, depending on the character:
+- Optional: []
+- Obligatory: <>
+- There are several options that can be used in this argument: /
+
+
+## Commands:
+
+`- sbr reload`
+<p>Reload the plugin</p>
+
+***
+
+`- sbr region set/remove <name>`
+<p>Establish a region</p>
+
+***
+
+`- sbr bypass`
+<p>Allows you to break and place blocks in a region. (If a block is regenerating and is removed, it is deleted from the regeneration.</p>
+
+***
+
+`- sbr stats total`
+<p>Gets the total number of mined blocks in regions where SBR operates.</p>
+
+***
+
+`- sbr purge blocks`
+<p>Delete old blocks from storage that are no longer in BlockList.yml</p>
+
+***
+
+`- sbr purge players <days>`
+<p>Delete the data of players who have not logged in for (x) days.</p>
+
+***
+
+`- sbr terminate`
+<p>Complete the current block regeneration.</p>
+
