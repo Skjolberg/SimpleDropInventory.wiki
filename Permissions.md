@@ -2,12 +2,12 @@ Permissions available for use with SimpleBlockRegen.
 
 ## Permissions:
 
-`- sbr.use`
+`- sdi.use`
 <p>To use the command</p>
 
 ***
 
-`- sbr.admin`
+`- sdi.admin`
 <p>Contains all permissions</p>
 
 ***
