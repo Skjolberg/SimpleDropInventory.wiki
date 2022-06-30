@@ -1,4 +1,4 @@
-Permissions available for use with SimpleBlockRegen.
+Permissions available for use with SimpleDropInventory.
 
 ## Permissions:
 
