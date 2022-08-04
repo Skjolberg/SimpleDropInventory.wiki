@@ -1,4 +1,4 @@
-```
+```yaml
 # In these worlds SDI will not work
 Disabled-Worlds:
   - mine
